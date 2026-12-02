@@ -130,3 +130,34 @@ h2 { font-size: clamp(32px, 4vw, 44px); line-height: 1.17; margin-bottom: 0; }
   .footer-inner { flex-direction: column; gap: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+
+
+/* Consistent SVG icons across devices */
+.icon-svg {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  vertical-align: middle;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.inline-icon {
+  width: 15px;
+  height: 15px;
+  margin-left: 3px;
+}
+
+.project-symbol .icon-svg {
+  width: 20px;
+  height: 20px;
+}
+
+.skill-icon .icon-svg {
+  width: 24px;
+  height: 24px;
+}
